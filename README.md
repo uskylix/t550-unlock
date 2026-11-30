@@ -3,6 +3,7 @@
 **Box:** FPT Play Box T550 — Amlogic **S905X2**, 2 GB RAM / 16 GB eMMC, WiFi Broadcom AP6398S, LAN 100 Mbit (PHY nội bộ / RMII).
 **Không cần:** BROM, UART, đục lỗ, đầu đọc thẻ, tiền.
 **Cần:** 1 USB stick ≥ 8 GB, 1 cáp USB (cổng OTG của box → PC), adapter 12 V, dây LAN.
+**Thông báo:** Có thể nó sẽ không hoạt động ở FPT Playbox+ T550 của bạn. Nếu nó hỏng, chúng mình không chịu trách nhiệm!
 
 Cách làm: box có sẵn **"burn mode"** `1b8e:c003` ngay khi cấp điện. Ở chế độ này u-boot cho phép chạy lệnh và **đọc/ghi phân vùng `env`** — mà `env` chứa đúng 2 biến quyết định khoá/mở bootloader. Sửa 2 biến đó là xong, không cần đụng tới BROM.
 
