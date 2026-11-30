@@ -1,0 +1,6 @@
+# Copy noi dung nay vao phan vung FAT (511MB) cua USB Armbian.
+# QUAN TRONG: giu nguyen dong APPEND cua image goc, chi doi FDT.
+LINUX=/zImage
+INITRD=/uInitrd
+FDT=/dtb/amlogic/meson-g12a-x96-max-rmii.dtb
+APPEND=root=UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx rootflags=data=writeback rw rootwait rootfstype=ext4 console=ttyAML0,115200n8 console=tty0 no_console_suspend consoleblank=0 fsck.fix=yes fsck.repair=yes net.ifnames=0 max_loop=128 cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory swapaccount=1 video=HDMI-A-1:1920x1080@60e plymouth.enable=0
